@@ -42,7 +42,8 @@ _LIBRARY_WORDS = frozenset(
     "prescription prescriptions invoice invoices bill bills note notes".split()
 )
 _INVENTORY_RE = re.compile(
-    r"\b(how many|list|show|which|what)\b.*\b(prescriptions?|invoices?|bills?|notes?|documents?|files?|uploads?|docs?)\b",
+    r"\b(how many|list|show|which|what)\b.*"
+    r"\b(prescriptions?|invoices?|bills?|notes?|documents?|files?|uploads?|docs?)\b",
     re.IGNORECASE,
 )
 _KIND_PATTERNS = (
